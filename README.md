@@ -1,5 +1,7 @@
 # USB Trackpad
 
+**Stato:** Stabile · fa parte di [Selfmade Utilities](https://github.com/bennhouse)
+
 Trasforma un telefono Android nel trackpad del tuo Mac o PC Windows, collegato con il cavo USB.
 Colleghi il telefono e il trackpad si apre da solo: niente Wi-Fi, niente Bluetooth, niente app da avviare.
 
